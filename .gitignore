@@ -1,0 +1,18 @@
+data/
+__pycache__/
+*.pyc
+
+# User data
+data/
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
